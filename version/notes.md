@@ -6,4 +6,4 @@
 - Barres Govee : Leur ambiance d’origine n’apparaît plus, et elles clignotent moins à l’allumage.
 
 versionCode: 11
-sha256: da44c7dfff9f7f90e8968ef564e9ca33e18dc16266dafc9280b24e3b6632a431
+sha256: 785be931d3155b5d3d6ae9ecaec6de09f34b33284c1881e8c3fecd424441f934
