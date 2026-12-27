@@ -1,0 +1,24 @@
+name: Publier la version
+# Se lance à la main : onglet Actions, « Publier la version », Run workflow.
+# Prend l'APK et les notes du dossier version/ et en fait une version que l'app sait lire.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -euo pipefail
+          cd version
+          nom=$(tr -d '[:space:]' < nom.txt)
+          voulu=$(grep -oP '^sha256: \K[0-9a-f]{64}$' notes.md)
+          recu=$(sha256sum Luma-Studio.apk | cut -d' ' -f1)
+          test "$voulu" = "$recu" || { echo "::error::L'APK ne correspond pas aux notes, rien n'est publié."; exit 1; }
+          grep -qP '^versionCode: \d+$' notes.md
+          gh release create "v$nom" Luma-Studio.apk --repo "$GITHUB_REPOSITORY" --title "Luma Studio $nom" --notes-file notes.md --latest
