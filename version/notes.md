@@ -1,9 +1,9 @@
 ## Nouveautés
-- Compte Google : Dans les réglages, retrouve tes lumières, effets et scènes sur tes autres appareils.
-- De vrais blancs pour éclairer : Chaud, neutre, froid, lecture, veilleuse, et un curseur du chaud au froid.
-- L’interrupteur ne casse plus rien : Coupe puis remets le courant, ta lumière reprend ce qu’elle faisait.
-- Le bouton du boîtier WiZ : Il éteint et rallume pour de bon, même pendant un effet.
+- Groupes à part : Tes appareils et tes groupes ne sont plus mélangés.
+- Compte Google : Retrouve tout sur tes autres appareils, dans les réglages.
+- De vrais blancs pour éclairer : Du chaud au froid, avec un curseur.
+- Interrupteur et bouton WiZ : Ta lumière s’éteint pour de bon et reprend son effet.
 - Barres Govee : Leur ambiance d’origine n’apparaît plus à l’allumage ni à l’extinction.
 
-versionCode: 9
-sha256: 952697eebcbb08ef588bffbe9dc4224ed324da2cbc6a2bd2be0a6925835a0211
+versionCode: 10
+sha256: da44c7dfff9f7f90e8968ef564e9ca33e18dc16266dafc9280b24e3b6632a431
