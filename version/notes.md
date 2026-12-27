@@ -1,9 +1,8 @@
 ## Nouveautés
-- Des effets fluides : Jusqu’à 120 images par seconde, et un fondu quand tu changes d’effet.
-- Tes vraies lumières aussi : Plus d’images envoyées, et moins de sauts entre elles.
-- Le son va jusqu’au bout : Tout le bandeau s’allume sur les temps forts, et les groupes peuvent suivre.
-- La forme en un appui : Après l’analyse, un seul bouton pour la garder.
-- Tes groupes dans le widget : Leurs lumières côte à côte.
+- Des vagues qui glissent : Sur un bandeau WiZ, les effets avancent segment par segment au lieu de sauter par blocs.
+- Plus d’à-coups : Tous les effets passent d’une LED à l’autre en fondu, dans l’app et sur tes lumières.
+- Crée tes vumètres : Barre, vague, lumière, onde, spectre, choc : règle-les et garde-les dans l’onglet Audio.
+- Huit nouveaux effets musicaux : Vague sonore, Éclat, Onde sonore, Spectre et d’autres.
 
-versionCode: 4
-sha256: 35b0b579011a17e7da6c5036bdbb0ece5827ee4372a4c5bc5cc420311fe602ff
+versionCode: 5
+sha256: fece6eb8fc97c2e466492e10d176d3847d23a4542cc1344ce99b46303c653d4b
