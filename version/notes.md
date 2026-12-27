@@ -1,7 +1,9 @@
 ## Nouveautés
-- Des envois réguliers : Le Wi-Fi du téléphone reste réactif pendant un effet : les images n’arrivent plus par paquets.
-- Mises à jour sans blocage : Tes lumières restent sur une image fixe pendant l’installation, puis reprennent leur effet.
-- Moins d’insistance : Si un bandeau ne répond plus, Luma ralentit au lieu de le noyer.
+- Luma sur PC : Relie-le dans les réglages : mêmes lumières, effets et scènes des deux côtés.
+- Une douzaine de bugs en moins : Lumière débranchée repérée, groupes, scènes, widget et remise à zéro corrigés.
+- Des scènes fidèles : Elles gardent aussi l’intensité et ce que tu laisses éteint.
+- Renommer : Lumières, scènes et effets, depuis leur menu.
+- Fluide pendant des heures : Les effets ne se mettent plus à saccader quand Luma tourne longtemps.
 
-versionCode: 6
-sha256: 4e31d44568b8da4aa0ecb8674669c20b9f8d219b7b07335014494479b2412e2e
+versionCode: 7
+sha256: 15f58e07dbd763d4691f54d60f67bb871fd41b07758e2ca7154575830b966e0f

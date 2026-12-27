@@ -1,5 +1,6 @@
 # Luma Studio, versions
 
-L'application Android Luma Studio, prête à installer. Télécharge `Luma-Studio.apk` dans la dernière [version](https://github.com/Louca90/luma-releases/releases/latest).
+- Téléphone Android : `Luma-Studio.apk`, dans la dernière [version](https://github.com/Louca90/luma-releases/releases/latest).
+- PC Windows 10 ou 11 : `Luma-Studio.exe`, dans la dernière version « pour PC » de la [liste](https://github.com/Louca90/luma-releases/releases).
 
-Une fois installée, l'app propose elle-même les mises à jour.
+Une fois installées, les deux apps proposent elles-mêmes leurs mises à jour.
